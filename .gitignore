@@ -1,0 +1,8 @@
+data/
+node_modules/
+.DS_Store
+/.typing-acceptance.*/
+/AGENTS.md
+/public/terminal/*.tgz
+*.pem
+/.env*

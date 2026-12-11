@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover, interactive-widget=resizes-content">
+  <meta name="theme-color" content="#f3f6fa">
+  <meta name="description" content="用于会话共享、原文录入、分段交接和实时进度核对的协作工作区。">
+  <title>文本协作台</title>
+  <link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="night-game" class="notranslate" translate="no">
+    <header class="site-head">
+      <div class="head-wrap">
+        <a href="/" class="brand" data-home><span class="brand-mark" aria-hidden="true"><span></span></span><span>文本协作台</span></a>
+        <nav class="site-nav" aria-label="主导航"><a href="/history" data-history>我的战绩</a><a href="/#modes" data-modes>录入方式</a><button class="nav-button" data-dialog="join">加入会话</button></nav>
+        <span class="head-signal"><i></i> 协作服务</span>
+      </div>
+    </header>
+    <main id="app"></main>
+    <footer id="site-foot" class="site-foot"><span>文本协作台</span><a href="/material-sources.txt" target="_blank" rel="noopener">题库来源</a><a href="#top" data-top>回到顶部 ↑</a></footer>
+    <div class="toast-zone" id="toasts" role="status" aria-live="polite"></div>
+    <dialog id="portal" class="portal" aria-labelledby="portal-title"></dialog>
+  </div>
+  <script type="module" src="/app.js"></script>
+</body>
+</html>

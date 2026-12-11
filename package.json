@@ -1,0 +1,63 @@
+{
+  "name": "text-collab-terminal",
+  "version": "1.43.1",
+  "description": "文本协作台文本录入终端",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "bin": {
+    "textdesk": "./terminal.js"
+  },
+  "files": [
+    "terminal.js",
+    "terminal/",
+    "server.js",
+    "room.js",
+    "room-history.js",
+    "room-writer.js",
+    "prompt-rotation.js",
+    "device-history.js",
+    "public/index.html",
+    "public/app.js",
+    "public/offline-worker.js",
+    "public/styles.css",
+    "public/favicon.svg",
+    "public/practice.js",
+    "public/practice-save.js",
+    "public/prompts.js",
+    "public/long-prompts.js",
+    "public/material-sources.txt",
+    "public/awards.js",
+    "public/rules.js",
+    "public/session-labels.js",
+    "public/history.js",
+    "public/browser-history.js",
+    "public/history-view.js",
+    "public/review.js",
+    "public/invite.js",
+    "public/entry-request.js",
+    "public/edit-outbox.js",
+    "public/room-edit-journal.js",
+    "public/composer.js",
+    "public/reading-hint.js",
+    "public/xiaohe-keys.js",
+    "public/input-words.js",
+    "public/device-sync.js",
+    "public/browser-sync.js"
+  ],
+  "scripts": {
+    "start": "node server.js",
+    "terminal": "node terminal.js",
+    "catalog:build": "node scripts/build-catalog.js",
+    "input:build": "node scripts/build-input.js",
+    "pack:terminal": "node scripts/pack-terminal.js",
+    "test": "node --test",
+    "release:terminal": "node scripts/release-terminal.js"
+  },
+  "textdeskUpdate": {
+    "url": "http://192.168.51.6:3270/latest.json",
+    "publicKey": "-----BEGIN PUBLIC KEY-----\nMCowBQYDK2VwAyEAIATO0riKCOiK36D9g9kxq3k341WFQ7ywH/TQyEH/ijk=\n-----END PUBLIC KEY-----\n"
+  }
+}

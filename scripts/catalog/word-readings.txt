@@ -1,0 +1,324 @@
+# 从 CC-CEDICT 核对题内词语，保留与 ICU 默认音不同的词音，去除声调并以 v 表示 ü。
+# 词典快照 2026-11-30。兼作语法组合的词另列题内常用读法。
+# CC-CEDICT contributors / MDBG / Paul Andrew Denisowski (CEDICT), CC BY-SA 4.0。
+# https://www.mdbg.net/chinese/dictionary?page=cc-cedict
+# https://creativecommons.org/licenses/by-sa/4.0/
+一席之地|yi xi zhi di
+一长一短|yi chang yi duan
+三重奏|san chong zou
+下地|xia di
+不了|bu le|bu liao
+丑角|chou jue
+中的|zhong de|zhong di
+主角|zhu jue
+乐器|yue qi
+乐手|yue shou
+乐曲|yue qu
+乐章|yue zhang
+乐谱|yue pu
+乐队|yue dui
+了结|liao jie
+了解|liao jie
+二十八宿|er shi ba xiu
+二重唱|er chong chang
+产地|chan di
+京都|jing du
+亲家|qing jia
+传记|zhuan ji
+伸长|shen chang
+似的|shi de
+低地|di di
+佛像|fo xiang
+佛家|fo jia
+佛山|fo shan
+佛教|fo jiao
+佛经|fo jing
+供给|gong ji
+便宜|bian yi|pian yi
+修长|xiu chang
+倔强|jue jiang
+全长|quan chang
+内地|nei di
+出没|chu mo
+出生地|chu sheng di
+刚劲|gang jing
+到了|dao le|dao liao
+削尖|xiao jian
+削铅笔|xiao qian bi
+加勒比|jia le bi
+匀称|yun chen
+协调|xie tiao
+占卜|zhan bu
+占地|zhan di
+厚薄|hou bao|hou bo
+原产地|yuan chan di
+原地|yuan di
+参差|cen ci
+双重|shuang chong
+反弹|fan tan
+受不了|shou bu liao
+口角|kou jiao|kou jue
+台地|tai di
+各地|ge di
+同行|tong hang|tong xing
+周长|zhou chang
+器乐|qi yue
+四重奏|si chong zou
+因地制宜|yin di zhi yi
+国乐|guo yue
+土地|tu di
+地上|di shang
+地下|di xia
+地下水|di xia shui
+地下茎|di xia jing
+地中海|di zhong hai
+地产|di chan
+地位|di wei
+地势|di shi
+地区|di qu
+地名|di ming
+地图|di tu
+地址|di zhi
+地域|di yu
+地基|di ji
+地壳|di qiao
+地壳运动|di qiao yun dong
+地层|di ceng
+地带|di dai
+地平线|di ping xian
+地底|di di
+地形|di xing
+地心引力|di xin yin li
+地方|di fang
+地板|di ban
+地核|di he
+地步|di bu
+地毯|di tan
+地滑|di hua
+地点|di dian
+地热|di re
+地狱|di yu
+地球|di qiu
+地理|di li
+地理位置|di li wei zhi
+地盘|di pan
+地磁|di ci
+地籍|di ji
+地衣|di yi
+地表|di biao
+地貌|di mao
+地质|di zhi
+地铁|di tie
+地震|di zhen
+地面|di mian
+场地|chang di
+基地|ji di
+堵塞|du se
+声乐|sheng yue
+外地|wai di
+多重|duo chong
+大地|da di
+大夫|da fu|dai fu
+大王|da wang|dai wang
+大都|da du|da dou
+天地|tian di
+失调|shi diao|shi tiao
+奇数|ji shu
+奏乐|zou yue
+套色|tao se|tao shai
+奥地利|ao di li
+女主角|nv zhu jue
+威吓|wei he
+实地|shi di
+对称|dui chen
+山地|shan di
+工地|gong di
+平地|ping di
+延长|yan chang
+弦乐|xian yue
+弹出|tan chu
+弹奏|tan zou
+弹性|tan xing
+弹琴|tan qin
+弹簧|tan huang
+强劲|qiang jing
+归还|gui huan
+当地|dang di
+得了|de le|de liao
+心地|xin di
+总长|zong chang|zong zhang
+恫吓|dong he
+成都|cheng du
+成都市|cheng du shi
+房地产|fang di chan
+所在地|suo zai di
+托勒密|tuo le mi
+扫地|sao di
+拓展|tuo zhan
+擅长|shan chang
+改行|gai hang
+故地|gu di
+日没|ri mo
+旦角|dan jue
+明朝|ming chao|ming zhao
+星宿|xing xiu
+曝光|bao guang
+曾孙|zeng sun
+朝阳|chao yang|zhao yang
+本地|ben di
+本色|ben se|ben shai
+标识|biao shi|biao zhi
+校准|jiao zhun
+校正|jiao zheng
+校订|jiao ding
+模具|mu ju
+模样|mu yang
+歌仔戏|ge zai xi
+此地|ci di
+殖民地|zhi min di
+民乐|min le|min yue
+沙地|sha di
+泊位|bo wei
+波长|bo chang
+海参|hai shen
+淹没|yan mo
+温和|wen he|wen huo
+湿地|shi di
+漫长|man chang
+烹调|peng tiao
+煮熟|zhu shu|zhu shou
+爪子|zhua zi
+牛仔|niu zai
+特地|te di
+率先|shuai xian
+琢磨|zhuo mo|zuo mo
+甘地|gan di
+田地|tian di
+甲壳|jia qiao
+男主角|nan zhu jue
+番茄|fan qie
+的确|di que
+盆地|pen di
+盛装|cheng zhuang|sheng zhuang
+目的|mu di
+目的地|mu di di
+着地|zhuo di|zhao di
+着实|zhuo shi
+着急|zhao ji
+着手|zhuo shou
+着色|zhuo se
+着重|zhuo zhong
+着陆|zhuo lu
+磅礴|pang bo
+种地|zhong di
+稀薄|xi bo
+空地|kong di
+空调|kong tiao
+穿着|chuan zhe|chuan zhuo
+端的|duan di
+管弦乐队|guan xian yue dui
+粘性|nian xing
+细长|xi chang
+给予|ji yu
+统率|tong shuai
+罢了|ba le|ba liao
+耙子|pa zi
+膀胱|pang guang
+草地|cao di
+莎草|suo cao
+菜地|cai di
+落地|luo di
+落地生根|luo di sheng gen
+薄膜|bo mo
+薄荷|bo he
+薄荷糖|bo he tang
+薄雾|bo wu
+藤蔓|teng wan
+蛤蜊|ge li
+行业|hang ye
+行列|hang lie
+行长|hang zhang
+衣着|yi zhuo
+补给|bu ji
+补给站|bu ji zhan
+西藏|xi zang
+见长|jian chang
+角色|jue se
+调剂|tiao ji
+调味|tiao wei
+调和|tiao he
+调律|tiao lv
+调整|tiao zheng
+调料|tiao liao
+调校|tiao jiao
+调节|tiao jie
+调配|diao pei|tiao pei
+调音|tiao yin
+谷地|gu di
+质地|zhi di
+身长|shen chang
+轻薄|qing bo
+迁都|qian du
+还原|huan yuan
+还给|huan gei
+邮差|you chai
+都会|dou hui|du hui
+都市|du shi
+都江堰|du jiang yan
+重修|chong xiu
+重叠|chong die
+重合|chong he
+重回|chong hui
+重复|chong fu
+重奏|chong zou
+重建|chong jian
+重排|chong pai
+重新|chong xin
+重点|chong dian|zhong dian
+重现|chong xian
+重组|chong zu
+重阳节|chong yang jie
+钥匙|yao shi
+铜管乐器|tong guan yue qi
+银行|yin hang
+长久|chang jiu
+长久以来|chang jiu yi lai
+长命|chang ming
+长城|chang cheng
+长处|chang chu
+长尾|chang wei
+长度|chang du
+长方体|chang fang ti
+长方形|chang fang xing
+长春|chang chun
+长期|chang qi
+长条|chang tiao
+长柄|chang bing
+长椅|chang yi
+长江|chang jiang
+长江流域|chang jiang liu yu
+长沙|chang sha
+长短|chang duan
+长石|chang shi
+长笛|chang di
+长篇|chang pian
+长达|chang da
+长途|chang tu
+长青|chang qing
+长颈鹿|chang jing lu
+阵地|zhen di
+阻塞|zu se
+附着|fu zhuo
+陆地|lu di
+隐没|yin mo
+雅乐|ya yue
+集散地|ji san di
+雕琢|diao zhuo
+雪地|xue di
+露点|lou dian|lu dian
+露背|lou bei
+音乐|yin yue
+音乐剧|yin yue ju
+首都|shou du
+高地|gao di
+龟兹|qiu ci
